@@ -13,6 +13,5 @@
 <img src="https://64.media.tumblr.com/de90880e79b009dc3dd7ef07c2fa6485/aba825d4794e7051-30/s2048x3072/2d5655d83d8f684efe7f8f9e135536c048d3ea32.pnj" width="250">
 
 
-6teen . any pronouns for sure!
+any/she ,, sign ata ,, for sure : )
 
-alone or with friends / my bf , w2c
